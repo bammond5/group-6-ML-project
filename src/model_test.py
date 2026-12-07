@@ -119,7 +119,7 @@ def evaluate_model(
     if importances is not None:
 
         importance_df = pd.DataFrame({
-            "Feature": data.columns[1:],
+            "Feature": data.drop(columns=["TARGET"]).columns,
             "Importance": importances
         }).sort_values(
             by="Importance",
