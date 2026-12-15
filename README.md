@@ -6,4 +6,4 @@ This model is designed to predict the likelihood of an individual requesting for
 
 ## Source code
 
-Scripts used for data exploration, initial model testing, hyperparameter tuning and evaluation of generalization error can be found in <code>/src</code.
+Scripts used for data exploration, initial model testing, hyperparameter tuning and evaluation of generalization error can be found in <code>/src</code>.
